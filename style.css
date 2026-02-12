@@ -1,48 +1,115 @@
+/* ===== Global Styling ===== */
 body {
     margin: 0;
-    font-family: "Segoe UI", sans-serif;
-    background: radial-gradient(circle at top, #b9c1e1, #666d8d 40%, #d7d4d4);
-    color: #131313;
+    font-family: "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    color: #f1f5f9;
     text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
+/* ===== Title Section ===== */
 h1 {
-    margin-top: 20px;
-    font-size: 2.2rem;
+    margin-top: 30px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #38bdf8, #22c55e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
 .subtitle {
-    color: #0f0f0f;
-    margin-bottom: 15px;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+    font-size: 1rem;
 }
 
+/* ===== Controls Card ===== */
 .controls {
-    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px 25px;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    margin-bottom: 30px;
+    transition: 0.3s ease;
 }
 
+.controls:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Input Styling ===== */
 input {
-    padding: 10px;
-    width: 140px;
+    padding: 12px;
+    width: 160px;
     font-size: 16px;
-    border-radius: 6px;
-    border: none;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    outline: none;
+    background: #1e293b;
+    color: #f1f5f9;
+    transition: 0.3s ease;
 }
 
+input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.6);
+}
+
+/* ===== Button Styling ===== */
 button {
-    padding: 10px 16px;
-    margin-left: 6px;
+    padding: 12px 18px;
+    margin-left: 8px;
     border: none;
-    border-radius: 6px;
-    font-weight: bold;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
     cursor: pointer;
+    transition: all 0.25s ease;
+    color: white;
 }
 
-button.insert { background: #22c55e; }
-button.delete { background: #ef4444; }
-button.search { background: #38bdf8; }
+/* Insert Button */
+button.insert {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+}
 
+button.insert:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(34, 197, 94, 0.5);
+}
+
+/* Delete Button */
+button.delete {
+    background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+button.delete:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(239, 68, 68, 0.5);
+}
+
+/* Search Button */
+button.search {
+    background: linear-gradient(135deg, #38bdf8, #0284c7);
+}
+
+button.search:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(56, 189, 248, 0.5);
+}
+
+/* ===== Canvas Area ===== */
 canvas {
     display: block;
-    margin: auto;
-    background: transparent;
+    margin: 20px auto 40px auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    padding: 10px;
 }
